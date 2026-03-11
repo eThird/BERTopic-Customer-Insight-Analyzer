@@ -1,15 +1,5 @@
 # Topic Modelling in Business Intelligence
 
-### BERTopic and FASTopic in Code
-
-This repository contains the complete Python code and assets for the article:
-
-**“Topic Modelling in Business Intelligence: BERTopic and FASTopic in Code”**
-Published on *Towards Data Science* (January 22, 2025).
-
-The project demonstrates how **BERTopic** and **FASTopic** can be used to extract, analyze, and visualize topics from real-world **customer review data** within a **Business Intelligence (BI)** workflow.
-
----
 
 # Project Overview
 
